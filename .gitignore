@@ -1,0 +1,25 @@
+# Java build output
+*.class
+bin/
+out/
+build/
+target/
+
+# Generated application data
+run_summary.txt
+
+# IDE settings
+.idea/
+.vscode/
+.qodo/
+*.iml
+.classpath
+.project
+.settings/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
