@@ -1,4 +1,4 @@
-# Elden Word
+# Elden World
 
 Elden Word is a console-based turn-based RPG written in Java. I built it to explore object-oriented design, recursion, testing, file I/O, and interactions between multiple game systems in a project that was more substantial than a collection of isolated programming exercises.
 
